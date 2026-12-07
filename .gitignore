@@ -1,0 +1,17 @@
+# Environment & Python
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+
+# Sensitive Student PII Documents (Never commit or push)
+*.pdf
+*.docx
+個人同意書/
+rdq/
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+~$*
